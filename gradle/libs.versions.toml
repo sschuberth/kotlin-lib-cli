@@ -1,6 +1,6 @@
 [versions]
 detektPlugin = "2.0.0-alpha.7"
-graalVmNativeImagePlugin = "1.1.20"
+graalVmNativeImagePlugin = "1.1.21"
 kotlinPlugin = "2.5.0"
 sortDependenciesPlugin = "0.21.0"
 tapmocPlugin = "0.5.0"
